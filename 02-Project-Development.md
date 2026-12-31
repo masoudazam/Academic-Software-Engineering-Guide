@@ -1,46 +1,48 @@
 ﻿# Step 02 - Project Development
 
-## Ù‡Ø¯Ù
+## Objective
 
-ØªØ­Ù„ÛŒÙ„ Ù¾Ø±ÙˆÚ˜Ù‡ Ø§ÙˆÙ„ÛŒÙ‡ Ùˆ ØªØ¨Ø¯ÛŒÙ„ Ø¢Ù† Ø¨Ù‡ ÛŒÚ© Ù†Ø±Ù… Ø§ÙØ²Ø§Ø± Ù‚Ø§Ø¨Ù„ ØªÙˆØ³Ø¹Ù‡.
+Analyze and transform an existing academic project into a functional desktop application.
 
-## 1. ØªØ­Ù„ÛŒÙ„ Ù¾Ø±ÙˆÚ˜Ù‡
+## 1. Project Analysis
 
-Ù‚Ø¨Ù„ Ø§Ø² Ø¨Ø±Ù†Ø§Ù…Ù‡ Ù†ÙˆÛŒØ³ÛŒ Ø¨Ù‡ Ø³ÙˆØ§Ù„Ø§Øª Ø²ÛŒØ± Ù¾Ø§Ø³Ø® Ø¯Ù‡ÛŒØ¯:
+Identify:
 
-- Ù¾Ø±ÙˆÚ˜Ù‡ Ú†Ù‡ Ù…Ø´Ú©Ù„ÛŒ Ø±Ø§ Ø­Ù„ Ù…ÛŒ Ú©Ù†Ø¯ØŸ
-- Ú©Ø§Ø±Ø¨Ø±Ø§Ù† Ø¢Ù† Ú†Ù‡ Ú©Ø³Ø§Ù†ÛŒ Ù‡Ø³ØªÙ†Ø¯ØŸ
-- Ø§Ù…Ú©Ø§Ù†Ø§Øª ÙØ¹Ù„ÛŒ Ú†ÛŒØ³ØªØŸ
-- Ú†Ù‡ Ù…Ø´Ú©Ù„Ø§ØªÛŒ Ø¨Ø§ÛŒØ¯ Ø§ØµÙ„Ø§Ø­ Ø´ÙˆÙ†Ø¯ØŸ
-- Ø§Ø·Ù„Ø§Ø¹Ø§Øª Ú†Ú¯ÙˆÙ†Ù‡ Ø°Ø®ÛŒØ±Ù‡ Ù…ÛŒ Ø´ÙˆÙ†Ø¯ØŸ
+- The purpose of the application.
+- Target users.
+- Existing features.
+- Missing functionality.
+- Current technical limitations.
+- Data storage requirements.
 
-## 2. ØªØ¹ÛŒÛŒÙ† Ù†ÛŒØ§Ø²Ù…Ù†Ø¯ÛŒ Ù‡Ø§
+Create a backup of the original project before making changes.
 
-Ø­Ø¯Ø§Ù‚Ù„ Ù¾Ù†Ø¬ Ù†ÛŒØ§Ø²Ù…Ù†Ø¯ÛŒ Ø§ØµÙ„ÛŒ Ù¾Ø±ÙˆÚ˜Ù‡ Ø®ÙˆØ¯ Ø±Ø§ Ø¨Ù†ÙˆÛŒØ³ÛŒØ¯.
+## 2. Requirements Engineering
 
-Ù…Ø«Ø§Ù„:
+Define the functional requirements of your application.
 
-- Ø«Ø¨Øª Ø§Ø·Ù„Ø§Ø¹Ø§Øª
-- Ù†Ù…Ø§ÛŒØ´ Ø§Ø·Ù„Ø§Ø¹Ø§Øª
-- Ø¬Ø³ØªØ¬Ùˆ
-- ÙˆÛŒØ±Ø§ÛŒØ´
-- Ø­Ø°Ù
+Common examples:
 
-Ù†ÛŒØ§Ø²Ù…Ù†Ø¯ÛŒ Ù‡Ø§ Ø¨Ø§ÛŒØ¯ Ù…Ø·Ø§Ø¨Ù‚ Ù…ÙˆØ¶ÙˆØ¹ Ù¾Ø±ÙˆÚ˜Ù‡ Ø´Ù…Ø§ Ø¨Ø§Ø´Ù†Ø¯.
+- Create records.
+- Display records.
+- Search records.
+- Update records.
+- Delete records.
+- Generate reports.
 
-## 3. Ø³Ø§Ø®Øª Ù¾Ø±ÙˆÚ˜Ù‡ Ø¯Ø³Ú©ØªØ§Ù¾
+## 3. Create a Desktop Application
 
-Ø§Ú¯Ø± Ù¾Ø±ÙˆÚ˜Ù‡ Ø§ÙˆÙ„ÛŒÙ‡ Ø´Ù…Ø§ Ø¨Ø§ HTML, CSS Ùˆ JavaScript Ø³Ø§Ø®ØªÙ‡ Ø´Ø¯Ù‡ Ø§Ø³ØªØŒ Ù…ÛŒ ØªÙˆØ§Ù†ÛŒØ¯ Ø§Ø² Windows Forms Ùˆ WebView2 Ø§Ø³ØªÙØ§Ø¯Ù‡ Ú©Ù†ÛŒØ¯.
+For projects using HTML, CSS and JavaScript, Windows Forms and WebView2 provide a desktop integration option.
 
 ```powershell
-dotnet new winforms -n MyAcademicApp -f net10.0
+dotnet new winforms -n MyAcademicApp
 cd MyAcademicApp
 dotnet add package Microsoft.Web.WebView2
 dotnet build
 dotnet run
 ```
 
-## 4. Ø³Ø§Ø®ØªØ§Ø± Ù¾ÛŒØ´Ù†Ù‡Ø§Ø¯ÛŒ
+## 4. Recommended Project Structure
 
 ```text
 MyAcademicApp/
@@ -55,24 +57,22 @@ MyAcademicApp/
     MyAcademicApp.csproj
 ```
 
-## 5. Ù…Ø±Ø§Ø­Ù„ Ù¾ÛŒØ§Ø¯Ù‡ Ø³Ø§Ø²ÛŒ
+## 5. Desktop Integration
 
-1. Ø§Ø² Ù¾Ø±ÙˆÚ˜Ù‡ Ø§ÙˆÙ„ÛŒÙ‡ Ù†Ø³Ø®Ù‡ Ù¾Ø´ØªÛŒØ¨Ø§Ù† ØªÙ‡ÛŒÙ‡ Ú©Ù†ÛŒØ¯.
-2. ÙØ§ÛŒÙ„ Ù‡Ø§ÛŒ Ø±Ø§Ø¨Ø· Ú©Ø§Ø±Ø¨Ø±ÛŒ Ø®ÙˆØ¯ Ø±Ø§ Ø¯Ø± Frontend Ù‚Ø±Ø§Ø± Ø¯Ù‡ÛŒØ¯.
-3. Ú©Ù†ØªØ±Ù„ WebView2 Ø±Ø§ Ø¨Ù‡ ÙØ±Ù… Ø§ØµÙ„ÛŒ Ø§Ø¶Ø§ÙÙ‡ Ú©Ù†ÛŒØ¯.
-4. WebView2 Ø±Ø§ Ù…Ù‚Ø¯Ø§Ø±Ø¯Ù‡ÛŒ Ø§ÙˆÙ„ÛŒÙ‡ Ú©Ù†ÛŒØ¯.
-5. ÙØ§ÛŒÙ„ index.html Ø±Ø§ Ø¯Ø± WebView2 Ù†Ù…Ø§ÛŒØ´ Ø¯Ù‡ÛŒØ¯.
-6. ÙØ§ÛŒÙ„ Ù‡Ø§ÛŒ Frontend Ø±Ø§ Ø¨Ø±Ø§ÛŒ Ú©Ù¾ÛŒ Ø´Ø¯Ù† Ø¨Ù‡ Ø®Ø±ÙˆØ¬ÛŒ Build ØªÙ†Ø¸ÛŒÙ… Ú©Ù†ÛŒØ¯.
-7. Ø§Ø±ØªØ¨Ø§Ø· JavaScript Ùˆ C# Ø±Ø§ Ø¯Ø± ØµÙˆØ±Øª Ù†ÛŒØ§Ø² Ù¾ÛŒØ§Ø¯Ù‡ Ø³Ø§Ø²ÛŒ Ú©Ù†ÛŒØ¯.
-8. Ø§Ù…Ú©Ø§Ù†Ø§Øª Ù¾Ø±ÙˆÚ˜Ù‡ Ø±Ø§ ÛŒÚ©ÛŒ ÛŒÚ©ÛŒ Ø§ØµÙ„Ø§Ø­ Ú©Ù†ÛŒØ¯.
+1. Copy your frontend files into the Frontend directory.
+2. Add a WebView2 control to the main form.
+3. Initialize the WebView2 environment.
+4. Configure frontend files to copy to the build output.
+5. Load your local frontend using WebView2.
+6. Implement communication between JavaScript and C#.
+7. Validate messages received from the frontend.
+8. Implement and test each required feature.
 
-Ø¨Ø±Ø§ÛŒ Ø§Ø±ØªØ¨Ø§Ø· JavaScript Ùˆ C# Ø§Ø² WebMessageReceived Ùˆ PostWebMessageAsJson Ø§Ø³ØªÙØ§Ø¯Ù‡ Ú©Ù†ÛŒØ¯. Ù¾ÛŒØ§Ù… Ù‡Ø§ÛŒ Ø¯Ø±ÛŒØ§ÙØªÛŒ Ø¨Ø§ÛŒØ¯ Ø§Ø¹ØªØ¨Ø§Ø±Ø³Ù†Ø¬ÛŒ Ø´ÙˆÙ†Ø¯.
-
-Ù…Ø³ØªÙ†Ø¯Ø§Øª Ø±Ø³Ù…ÛŒ:
+Read the official documentation:
 
 https://learn.microsoft.com/microsoft-edge/webview2/
 
-## 6. Ù…Ø¯ÛŒØ±ÛŒØª Ù†Ø³Ø®Ù‡
+## 6. Version Control
 
 ```powershell
 dotnet new gitignore
@@ -81,13 +81,14 @@ git add .
 git commit -m "Initial project foundation"
 ```
 
-Ù‚Ø¨Ù„ Ø§Ø² Commit Ù…Ø·Ù…Ø¦Ù† Ø´ÙˆÛŒØ¯ ÙØ§ÛŒÙ„ Ù‡Ø§ÛŒ Ù…Ø­Ø±Ù…Ø§Ù†Ù‡ Ùˆ Ø¯ÛŒØªØ§Ø¨ÛŒØ³ ÙˆØ§Ù‚Ø¹ÛŒ ÙˆØ§Ø±Ø¯ Git Ù†Ù…ÛŒ Ø´ÙˆÙ†Ø¯.
+Review files before committing. Never commit credentials or private databases.
 
-## Ù…Ø¹ÛŒØ§Ø± Ù¾Ø°ÛŒØ±Ø´
+## Acceptance Checklist
 
-- [ ] Ù†ÛŒØ§Ø²Ù…Ù†Ø¯ÛŒ Ù‡Ø§ÛŒ Ù¾Ø±ÙˆÚ˜Ù‡ Ù…Ø´Ø®Øµ Ø´Ø¯Ù‡ Ø§Ù†Ø¯.
-- [ ] Ø¨Ø±Ù†Ø§Ù…Ù‡ Ø¯Ø³Ú©ØªØ§Ù¾ Ø¨Ø¯ÙˆÙ† Ø®Ø·Ø§ Ø§Ø¬Ø±Ø§ Ù…ÛŒ Ø´ÙˆØ¯.
-- [ ] Ø±Ø§Ø¨Ø· Ú©Ø§Ø±Ø¨Ø±ÛŒ Ù†Ù…Ø§ÛŒØ´ Ø¯Ø§Ø¯Ù‡ Ù…ÛŒ Ø´ÙˆØ¯.
-- [ ] Ù¾Ø±ÙˆÚ˜Ù‡ Ø¯Ø§Ø±Ø§ÛŒ Ø³Ø§Ø®ØªØ§Ø± Ù…Ù†Ø¸Ù… Ø§Ø³Øª.
+- [ ] Requirements are documented.
+- [ ] Desktop application launches.
+- [ ] Frontend is displayed correctly.
+- [ ] Required features are implemented.
+- [ ] Project structure is organized.
 
-[Ù…Ø±Ø­Ù„Ù‡ Ø¨Ø¹Ø¯ÛŒ](03-Database-Integration.md)
+[Next Step](03-Database-Integration.md)

@@ -1,74 +1,75 @@
 ﻿# Step 04 - Testing and Installer
 
-## Ù‡Ø¯Ù
+## Objective
 
-Ø¢Ù…Ø§Ø¯Ù‡ Ø³Ø§Ø²ÛŒ Ù†Ø±Ù… Ø§ÙØ²Ø§Ø± Ø¨Ø±Ø§ÛŒ Ø§Ø³ØªÙØ§Ø¯Ù‡ Ø¯Ø± Ú©Ù…Ù¾ÛŒÙˆØªØ± Ø¯ÛŒÚ¯Ø±Ø§Ù†.
+Prepare a stable application for installation and use.
 
-## 1. Ø¢Ø²Ù…Ø§ÛŒØ´ Ø¹Ù…Ù„Ú©Ø±Ø¯
+## 1. Functional Testing
 
-| Ø¢Ø²Ù…Ø§ÛŒØ´ | Ù†ØªÛŒØ¬Ù‡ |
+| Test | Result |
 | --- | --- |
-| Ø§Ø¬Ø±Ø§ÛŒ Ø¨Ø±Ù†Ø§Ù…Ù‡ | Pending |
-| Ø«Ø¨Øª Ø§Ø·Ù„Ø§Ø¹Ø§Øª | Pending |
-| ÙˆÛŒØ±Ø§ÛŒØ´ Ø§Ø·Ù„Ø§Ø¹Ø§Øª | Pending |
-| Ø­Ø°Ù Ø§Ø·Ù„Ø§Ø¹Ø§Øª | Pending |
-| Ø¬Ø³ØªØ¬Ùˆ | Pending |
-| Ø°Ø®ÛŒØ±Ù‡ Ø¯Ø§Ø¦Ù…ÛŒ Ø§Ø·Ù„Ø§Ø¹Ø§Øª | Pending |
-| Backup Ùˆ Restore | Pending |
-| Ø§Ø¹ØªØ¨Ø§Ø±Ø³Ù†Ø¬ÛŒ ÙˆØ±ÙˆØ¯ÛŒ | Pending |
+| Application startup | Pending |
+| Create records | Pending |
+| Update records | Pending |
+| Delete records | Pending |
+| Search records | Pending |
+| Data persistence | Pending |
+| Backup and restore | Pending |
+| Input validation | Pending |
 
-Ù†ØªÛŒØ¬Ù‡ ÙˆØ§Ù‚Ø¹ÛŒ Ù‡Ø± Ø¢Ø²Ù…Ø§ÛŒØ´ Ø±Ø§ Ø«Ø¨Øª Ú©Ù†ÛŒØ¯.
+Record actual results. Do not mark untested features as passed.
 
-## 2. Ø¨Ø±Ø±Ø³ÛŒ Ú©ØªØ§Ø¨Ø®Ø§Ù†Ù‡ Ù‡Ø§
+## 2. Dependency Security
 
 ```powershell
 dotnet list package --vulnerable --include-transitive
 ```
 
-Ø¯Ø± ØµÙˆØ±Øª Ù…Ø´Ø§Ù‡Ø¯Ù‡ Ø¢Ø³ÛŒØ¨ Ù¾Ø°ÛŒØ±ÛŒØŒ Ù†Ø³Ø®Ù‡ Ø³Ø§Ø²Ú¯Ø§Ø± Ùˆ Ø§Ù…Ù† Ú©ØªØ§Ø¨Ø®Ø§Ù†Ù‡ Ø±Ø§ Ø§Ù†ØªØ®Ø§Ø¨ Ú©Ù†ÛŒØ¯.
+Review reported vulnerabilities and update affected packages to compatible secure versions.
 
-## 3. Ø³Ø§Ø®Øª Ù†Ø³Ø®Ù‡ Release
+## 3. Release Build
 
 ```powershell
 dotnet build -c Release
 ```
 
-## 4. Ø§Ù†ØªØ´Ø§Ø± Ù†Ø³Ø®Ù‡ Windows x64
+## 4. Publish for Windows x64
 
 ```powershell
 dotnet publish -c Release -r win-x64 --self-contained true -o publish
 ```
 
-Ù†Ø³Ø®Ù‡ Self-contained Ø´Ø§Ù…Ù„ .NET Runtime Ø§Ø³ØªØŒ Ø§Ù…Ø§ Ø³Ø§ÛŒØ± Ù¾ÛŒØ´ Ù†ÛŒØ§Ø²Ù‡Ø§ Ù…Ø§Ù†Ù†Ø¯ WebView2 Runtime Ø¨Ø§ÛŒØ¯ Ø¬Ø¯Ø§Ú¯Ø§Ù†Ù‡ Ø¨Ø±Ø±Ø³ÛŒ Ø´ÙˆÙ†Ø¯.
+Self-contained deployment includes the .NET runtime. Other dependencies, including WebView2 Runtime, must be checked separately.
 
-## 5. Ø³Ø§Ø®Øª ÙØ§ÛŒÙ„ Ù†ØµØ¨
+## 5. Create a Windows Installer
 
-Ø§Ø² Inno Setup Ø§Ø³ØªÙØ§Ø¯Ù‡ Ú©Ù†ÛŒØ¯.
+Use Inno Setup:
 
-1. Ø¨Ø±Ù†Ø§Ù…Ù‡ Inno Setup Ø±Ø§ Ù†ØµØ¨ Ú©Ù†ÛŒØ¯.
-2. Script Wizard Ø±Ø§ Ø¨Ø§Ø² Ú©Ù†ÛŒØ¯.
-3. Ù†Ø§Ù… Ùˆ Ù†Ø³Ø®Ù‡ Ù¾Ø±ÙˆÚ˜Ù‡ Ø±Ø§ ÙˆØ§Ø±Ø¯ Ú©Ù†ÛŒØ¯.
-4. ÙØ§ÛŒÙ„ Ø§Ø¬Ø±Ø§ÛŒÛŒ Ùˆ ØªÙ…Ø§Ù… ÙØ§ÛŒÙ„ Ù‡Ø§ÛŒ Ø¶Ø±ÙˆØ±ÛŒ Ù¾ÙˆØ´Ù‡ publish Ø±Ø§ Ø§Ø¶Ø§ÙÙ‡ Ú©Ù†ÛŒØ¯.
-5. Ù…Ø³ÛŒØ± Ù†ØµØ¨ Ùˆ Shortcut Ø±Ø§ ØªØ¹ÛŒÛŒÙ† Ú©Ù†ÛŒØ¯.
-6. ÙØ§ÛŒÙ„ Setup Ø±Ø§ Compile Ú©Ù†ÛŒØ¯.
-7. Ù†ØµØ¨ØŒ Ø§Ø¬Ø±Ø§ Ùˆ Ø­Ø°Ù Ø¨Ø±Ù†Ø§Ù…Ù‡ Ø±Ø§ Ø¢Ø²Ù…Ø§ÛŒØ´ Ú©Ù†ÛŒØ¯.
+1. Open the Script Wizard.
+2. Enter your application name and version.
+3. Select the published executable.
+4. Include all required published files and subdirectories.
+5. Configure the installation directory.
+6. Create application shortcuts.
+7. Compile the installer.
+8. Test installation, execution and uninstallation.
 
-## 6. Ø¨Ø±Ø±Ø³ÛŒ ØµØ­Øª ÙØ§ÛŒÙ„ Ù†ØµØ¨
+## 6. Verify Installer Integrity
 
 ```powershell
 Get-FileHash ".\Setup.exe" -Algorithm SHA256
 ```
 
-Ù…Ø³ÛŒØ± Ùˆ Ù†Ø§Ù… ÙØ§ÛŒÙ„ Ø±Ø§ Ù…Ø·Ø§Ø¨Ù‚ Ù†ØµØ¨ Ú©Ù†Ù†Ø¯Ù‡ Ø®ÙˆØ¯ ØªØºÛŒÛŒØ± Ø¯Ù‡ÛŒØ¯.
+Replace Setup.exe with your actual installer path.
 
-Ø§Ú¯Ø± Ù†ØµØ¨ Ú©Ù†Ù†Ø¯Ù‡ Ø§Ù…Ø¶Ø§ÛŒ Ø¯ÛŒØ¬ÛŒØªØ§Ù„ Ù†Ø¯Ø§Ø±Ø¯ØŒ Ø§ÛŒÙ† Ù…ÙˆØ¶ÙˆØ¹ Ø±Ø§ Ø¯Ø± Ø±Ø§Ù‡Ù†Ù…Ø§ÛŒ Ù†ØµØ¨ Ø°Ú©Ø± Ú©Ù†ÛŒØ¯.
+Document whether the installer is digitally signed.
 
-## Ù…Ø¹ÛŒØ§Ø± Ù¾Ø°ÛŒØ±Ø´
+## Acceptance Checklist
 
-- [ ] ØªÙ…Ø§Ù… Ø§Ù…Ú©Ø§Ù†Ø§Øª Ø¶Ø±ÙˆØ±ÛŒ Ø¢Ø²Ù…Ø§ÛŒØ´ Ø´Ø¯Ù‡ Ø§Ù†Ø¯.
-- [ ] Release Build Ù…ÙˆÙÙ‚ Ø§Ø³Øª.
-- [ ] ÙØ§ÛŒÙ„ Ù†ØµØ¨ Ø³Ø§Ø®ØªÙ‡ Ø´Ø¯Ù‡ Ø§Ø³Øª.
-- [ ] Ø¨Ø±Ù†Ø§Ù…Ù‡ Ø±ÙˆÛŒ Ù…Ø­ÛŒØ· Ø¢Ø²Ù…Ø§ÛŒØ´ÛŒ Ø¯ÛŒÚ¯Ø± Ø§Ø¬Ø±Ø§ Ù…ÛŒ Ø´ÙˆØ¯.
-- [ ] SHA-256 ÙØ§ÛŒÙ„ Ù†ØµØ¨ Ø«Ø¨Øª Ø´Ø¯Ù‡ Ø§Ø³Øª.
+- [ ] Required features are tested.
+- [ ] Release build succeeds.
+- [ ] Installer is created.
+- [ ] Installation works in a separate test environment.
+- [ ] Installer SHA-256 is recorded.
 
-[Ù…Ø±Ø­Ù„Ù‡ Ø¨Ø¹Ø¯ÛŒ](05-Final-Submission.md)
+[Next Step](05-Final-Submission.md)

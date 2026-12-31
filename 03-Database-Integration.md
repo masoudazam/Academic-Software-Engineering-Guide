@@ -1,27 +1,21 @@
 ﻿# Step 03 - Database Integration
 
-## Ù‡Ø¯Ù
+## Objective
 
-Ø°Ø®ÛŒØ±Ù‡ Ø¯Ø§Ø¦Ù…ÛŒ Ø§Ø·Ù„Ø§Ø¹Ø§Øª Ø¯Ø± Ú©Ù…Ù¾ÛŒÙˆØªØ±.
+Implement persistent local data storage using SQLite.
 
-## 1. Ø§Ù†ØªØ®Ø§Ø¨ Ø¯ÛŒØªØ§Ø¨ÛŒØ³
-
-Ø¨Ø±Ø§ÛŒ Ù¾Ø±ÙˆÚ˜Ù‡ Ù‡Ø§ÛŒ Ú©ÙˆÚ†Ú© Ø¯Ø§Ù†Ø´Ú¯Ø§Ù‡ÛŒØŒ SQLite Ú¯Ø²ÛŒÙ†Ù‡ Ù…Ù†Ø§Ø³Ø¨ÛŒ Ø¨Ø±Ø§ÛŒ Ø°Ø®ÛŒØ±Ù‡ Ø§Ø·Ù„Ø§Ø¹Ø§Øª Ù…Ø­Ù„ÛŒ Ø§Ø³Øª.
-
-## 2. Ù†ØµØ¨ Ú©ØªØ§Ø¨Ø®Ø§Ù†Ù‡
-
-Ø¯Ø± Ù¾ÙˆØ´Ù‡ Ù¾Ø±ÙˆÚ˜Ù‡ Ø§Ø¬Ø±Ø§ Ú©Ù†ÛŒØ¯:
+## 1. Install SQLite Library
 
 ```powershell
 dotnet add package Microsoft.Data.Sqlite
 dotnet build
 ```
 
-## 3. Ø·Ø±Ø§Ø­ÛŒ Ø¯ÛŒØªØ§Ø¨ÛŒØ³
+## 2. Database Design
 
-Ø¬Ø¯ÙˆÙ„ Ù‡Ø§ Ø±Ø§ Ø¨Ø±Ø§Ø³Ø§Ø³ Ù†ÛŒØ§Ø²Ù…Ù†Ø¯ÛŒ Ù‡Ø§ÛŒ Ù¾Ø±ÙˆÚ˜Ù‡ Ø®ÙˆØ¯ Ø·Ø±Ø§Ø­ÛŒ Ú©Ù†ÛŒØ¯.
+Identify entities, attributes, primary keys and relationships based on your project requirements.
 
-Ù†Ù…ÙˆÙ†Ù‡ Ø¢Ù…ÙˆØ²Ø´ÛŒ Ù…Ø³ØªÙ‚Ù„:
+Example educational table:
 
 ```sql
 CREATE TABLE IF NOT EXISTS Items (
@@ -31,50 +25,58 @@ CREATE TABLE IF NOT EXISTS Items (
 );
 ```
 
-Ø§ÛŒÙ† Ø¬Ø¯ÙˆÙ„ ØµØ±ÙØ§Ù‹ Ø¨Ø±Ø§ÛŒ ÛŒØ§Ø¯Ú¯ÛŒØ±ÛŒ Ø§Ø³Øª. Ø³Ø§Ø®ØªØ§Ø± Ø¯ÛŒØªØ§Ø¨ÛŒØ³ Ù¾Ø±ÙˆÚ˜Ù‡ Ø§ØµÙ„ÛŒ Ø´Ù…Ø§ Ø¨Ø§ÛŒØ¯ Ù…Ø·Ø§Ø¨Ù‚ Ù…ÙˆØ¶ÙˆØ¹ Ø¢Ù† Ø·Ø±Ø§Ø­ÛŒ Ø´ÙˆØ¯.
+Design your own database schema according to your application.
 
-## 4. Ù…Ø­Ù„ Ø°Ø®ÛŒØ±Ù‡ Ø§Ø·Ù„Ø§Ø¹Ø§Øª
+## 3. Database Location
 
-Ø¯ÛŒØªØ§Ø¨ÛŒØ³ Ø±Ø§ Ø¯Ø± Ù¾ÙˆØ´Ù‡ Ø§Ø®ØªØµØ§ØµÛŒ Ø¨Ø±Ù†Ø§Ù…Ù‡ Ø¯Ø± LocalAppData Ø°Ø®ÛŒØ±Ù‡ Ú©Ù†ÛŒØ¯.
+Store writable application data under LocalAppData.
 
-Ù†Ù…ÙˆÙ†Ù‡ Ù…Ø³ÛŒØ±:
+Example:
 
 ```text
 %LOCALAPPDATA%\MyAcademicApp\Data\app.db
 ```
 
-Ø§Ø² Ø°Ø®ÛŒØ±Ù‡ Ø¯ÛŒØªØ§Ø¨ÛŒØ³ Ù‚Ø§Ø¨Ù„ ØªØºÛŒÛŒØ± Ø¯Ø± Program Files Ø®ÙˆØ¯Ø¯Ø§Ø±ÛŒ Ú©Ù†ÛŒØ¯.
+Avoid storing writable databases inside Program Files.
 
-## 5. Ø¹Ù…Ù„ÛŒØ§Øª Ø§ØµÙ„ÛŒ CRUD
+## 4. CRUD Operations
 
-| Ø¹Ù…Ù„ÛŒØ§Øª | Ú©Ø§Ø±Ø¨Ø±Ø¯ |
+| Operation | Purpose |
 | --- | --- |
-| CREATE | Ø«Ø¨Øª Ø§Ø·Ù„Ø§Ø¹Ø§Øª |
-| READ | Ø®ÙˆØ§Ù†Ø¯Ù† Ø§Ø·Ù„Ø§Ø¹Ø§Øª |
-| UPDATE | ÙˆÛŒØ±Ø§ÛŒØ´ Ø§Ø·Ù„Ø§Ø¹Ø§Øª |
-| DELETE | Ø­Ø°Ù Ø§Ø·Ù„Ø§Ø¹Ø§Øª |
+| Create | Insert new records |
+| Read | Retrieve records |
+| Update | Modify existing records |
+| Delete | Remove records |
 
-## 6. Ø§Ù…Ù†ÛŒØª Ùˆ Ù¾Ø´ØªÛŒØ¨Ø§Ù† Ú¯ÛŒØ±ÛŒ
+Implement these operations using a dedicated data access layer.
 
-- Ø¨Ø±Ø§ÛŒ Ø¯Ø³ØªÙˆØ±Ø§Øª SQL Ø§Ø² Parameter Ø§Ø³ØªÙØ§Ø¯Ù‡ Ú©Ù†ÛŒØ¯.
-- ÙˆØ±ÙˆØ¯ÛŒ Ú©Ø§Ø±Ø¨Ø±Ø§Ù† Ø±Ø§ Ø§Ø¹ØªØ¨Ø§Ø±Ø³Ù†Ø¬ÛŒ Ú©Ù†ÛŒØ¯.
-- Ø±Ù…Ø² Ø¹Ø¨ÙˆØ± Ø±Ø§ Ø¨Ù‡ ØµÙˆØ±Øª Ù…ØªÙ† Ø³Ø§Ø¯Ù‡ Ø°Ø®ÛŒØ±Ù‡ Ù†Ú©Ù†ÛŒØ¯.
-- Ø§Ø² Ø§Ù„Ú¯ÙˆØ±ÛŒØªÙ… Ù…Ø¹ØªØ¨Ø± Password Hashing Ø§Ø³ØªÙØ§Ø¯Ù‡ Ú©Ù†ÛŒØ¯.
-- Ø§Ø² Ø¯ÛŒØªØ§Ø¨ÛŒØ³ Ù†Ø³Ø®Ù‡ Ù¾Ø´ØªÛŒØ¨Ø§Ù† ØªÙ‡ÛŒÙ‡ Ú©Ù†ÛŒØ¯.
-- Ø¨Ø±Ø§ÛŒ Backup Ø§Ø² Ø±ÙˆØ´ Ø³Ø§Ø²Ú¯Ø§Ø± Ø¨Ø§ SQLite Ø§Ø³ØªÙØ§Ø¯Ù‡ Ú©Ù†ÛŒØ¯.
-- Ù‚Ø¨Ù„ Ø§Ø² Restore Ø§Ø² Ø§Ø·Ù„Ø§Ø¹Ø§Øª ÙØ¹Ù„ÛŒ Ù¾Ø´ØªÛŒØ¨Ø§Ù† Ø¨Ú¯ÛŒØ±ÛŒØ¯.
-- Ø¯ÛŒØªØ§Ø¨ÛŒØ³ ÙˆØ§Ù‚Ø¹ÛŒ Ø±Ø§ Ø¯Ø± GitHub Ù…Ù†ØªØ´Ø± Ù†Ú©Ù†ÛŒØ¯.
+## 5. Security
 
-Ù…Ø³ØªÙ†Ø¯Ø§Øª Ø±Ø³Ù…ÛŒ:
+- Use parameterized SQL queries.
+- Validate user input.
+- Never store plaintext passwords.
+- Use established password hashing algorithms.
+- Apply access controls when required.
+- Keep credentials outside source control.
+
+## 6. Backup and Restore
+
+Use SQLite-compatible backup methods.
+
+Always create a backup before restoring another database.
+
+Test backup and restore using synthetic data.
+
+## Official Documentation
 
 https://learn.microsoft.com/dotnet/standard/data/sqlite/
 
-## Ù…Ø¹ÛŒØ§Ø± Ù¾Ø°ÛŒØ±Ø´
+## Acceptance Checklist
 
-- [ ] Ø¯ÛŒØªØ§Ø¨ÛŒØ³ Ø§ÛŒØ¬Ø§Ø¯ Ù…ÛŒ Ø´ÙˆØ¯.
-- [ ] Ø§Ø·Ù„Ø§Ø¹Ø§Øª Ø«Ø¨Øª Ùˆ Ù†Ù…Ø§ÛŒØ´ Ø¯Ø§Ø¯Ù‡ Ù…ÛŒ Ø´ÙˆÙ†Ø¯.
-- [ ] Ø§Ø·Ù„Ø§Ø¹Ø§Øª Ù¾Ø³ Ø§Ø² Ø¨Ø³ØªÙ‡ Ø´Ø¯Ù† Ø¨Ø±Ù†Ø§Ù…Ù‡ Ø¨Ø§Ù‚ÛŒ Ù…ÛŒ Ù…Ø§Ù†Ù†Ø¯.
-- [ ] ÙˆÛŒØ±Ø§ÛŒØ´ Ùˆ Ø­Ø°Ù Ø§Ø·Ù„Ø§Ø¹Ø§Øª Ø¯Ø±Ø³Øª Ú©Ø§Ø± Ù…ÛŒ Ú©Ù†Ù†Ø¯.
-- [ ] Backup Ùˆ Restore Ø¢Ø²Ù…Ø§ÛŒØ´ Ø´Ø¯Ù‡ Ø§Ù†Ø¯.
+- [ ] Database initializes successfully.
+- [ ] CRUD operations work.
+- [ ] Data survives application restarts.
+- [ ] Input validation works.
+- [ ] Backup and restore are tested.
 
-[Ù…Ø±Ø­Ù„Ù‡ Ø¨Ø¹Ø¯ÛŒ](04-Testing-and-Installer.md)
+[Next Step](04-Testing-and-Installer.md)

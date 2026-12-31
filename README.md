@@ -1,26 +1,26 @@
 ﻿# Academic Software Engineering Guide
 
-## Ø±Ø§Ù‡Ù†Ù…Ø§ÛŒ Ø¹Ù…Ù„ÛŒ Ø³Ø§Ø®Øª Ù¾Ø±ÙˆÚ˜Ù‡ Ù‡Ø§ÛŒ Ø¯Ø§Ù†Ø´Ú¯Ø§Ù‡ÛŒ
+**Prepared by Masoud Azam**
 
-ØªÙ‡ÛŒÙ‡ Ùˆ ØªÙ†Ø¸ÛŒÙ…: Masoud Azam
+## Overview
 
-Ø§ÛŒÙ† Ø±Ø§Ù‡Ù†Ù…Ø§ Ø¨Ø±Ø§ÛŒ Ù…Ø­ØµÙ„Ø§Ù†ÛŒ ØªÙ‡ÛŒÙ‡ Ø´Ø¯Ù‡ Ø§Ø³Øª Ú©Ù‡ Ù…ÛŒ Ø®ÙˆØ§Ù‡Ù†Ø¯ Ù¾Ø±ÙˆÚ˜Ù‡ Ø¯Ø§Ù†Ø´Ú¯Ø§Ù‡ÛŒ Ø®ÙˆØ¯ Ø±Ø§ Ø¨Ù‡ ÛŒÚ© Ù†Ø±Ù… Ø§ÙØ²Ø§Ø± Ù‚Ø§Ø¨Ù„ Ø§Ø³ØªÙØ§Ø¯Ù‡ ØªØ¨Ø¯ÛŒÙ„ Ú©Ù†Ù†Ø¯.
+A practical, step-by-step software development guide for university students.
 
-Ù‡Ø¯Ù Ø§ÛŒÙ† Ø±Ø§Ù‡Ù†Ù…Ø§ Ø¢Ù…ÙˆØ²Ø´ Ù…Ø³ÛŒØ± ØªÙˆØ³Ø¹Ù‡ Ù†Ø±Ù… Ø§ÙØ²Ø§Ø± Ø§Ø³ØªØŒ Ù†Ù‡ Ø§Ø±Ø§Ø¦Ù‡ Ù¾Ø±ÙˆÚ˜Ù‡ Ø¢Ù…Ø§Ø¯Ù‡ ØªØ­ÙˆÛŒÙ„.
+This guide helps students transform academic projects into functional Windows desktop applications.
 
-## Ù…Ø±Ø§Ø­Ù„ Ø¢Ù…ÙˆØ²Ø´
+## Learning Roadmap
 
-| Ù…Ø±Ø­Ù„Ù‡ | Ù…ÙˆØ¶ÙˆØ¹ |
+| Step | Topic |
 | --- | --- |
-| 01 | [Ù†ØµØ¨ Ø§Ø¨Ø²Ø§Ø±Ù‡Ø§ÛŒ Ù…ÙˆØ±Ø¯ Ù†ÛŒØ§Ø²](01-Environment-Setup.md) |
-| 02 | [ØªØ­Ù„ÛŒÙ„ Ùˆ ØªÙˆØ³Ø¹Ù‡ Ù¾Ø±ÙˆÚ˜Ù‡](02-Project-Development.md) |
-| 03 | [Ø·Ø±Ø§Ø­ÛŒ Ùˆ Ø§ØªØµØ§Ù„ Ø¯ÛŒØªØ§Ø¨ÛŒØ³](03-Database-Integration.md) |
-| 04 | [Ø¢Ø²Ù…Ø§ÛŒØ´ Ùˆ Ø³Ø§Ø®Øª ÙØ§ÛŒÙ„ Ù†ØµØ¨](04-Testing-and-Installer.md) |
-| 05 | [Ù…Ø³ØªÙ†Ø¯Ø³Ø§Ø²ÛŒ Ùˆ ØªØ­ÙˆÛŒÙ„ Ù¾Ø±ÙˆÚ˜Ù‡](05-Final-Submission.md) |
+| 01 | [Development Environment](01-Environment-Setup.md) |
+| 02 | [Project Development](02-Project-Development.md) |
+| 03 | [Database Integration](03-Database-Integration.md) |
+| 04 | [Testing and Installer](04-Testing-and-Installer.md) |
+| 05 | [Final Submission](05-Final-Submission.md) |
 
-## ØªÚ©Ù†Ø§Ù„ÙˆÚ˜ÛŒ Ù‡Ø§ÛŒ Ù¾ÛŒØ´Ù†Ù‡Ø§Ø¯ÛŒ
+## Technology Stack
 
-- HTML, CSS, JavaScript
+- HTML, CSS and JavaScript
 - C# and .NET
 - Windows Forms
 - Microsoft WebView2
@@ -28,13 +28,24 @@
 - Git and GitHub
 - Inno Setup
 
-## Ø§ØµÙˆÙ„ Ø§Ø³ØªÙØ§Ø¯Ù‡
+## Learning Objectives
 
-- Ù‡Ø± Ù…Ø­ØµÙ„ Ø¨Ø§ÛŒØ¯ Ù¾Ø±ÙˆÚ˜Ù‡ Ø§Ø®ØªØµØ§ØµÛŒ Ø®ÙˆØ¯Ø´ Ø±Ø§ ØªÙˆØ³Ø¹Ù‡ Ø¯Ù‡Ø¯.
-- ØªÙ…Ø§Ù… Ù…Ø±Ø§Ø­Ù„ Ø±Ø§ Ø¨Ù‡ ØªØ±ØªÛŒØ¨ Ø§Ø¬Ø±Ø§ Ú©Ù†ÛŒØ¯.
-- Ù‚Ø¨Ù„ Ø§Ø² ØªØºÛŒÛŒØ± Ù¾Ø±ÙˆÚ˜Ù‡ØŒ Ù†Ø³Ø®Ù‡ Ù¾Ø´ØªÛŒØ¨Ø§Ù† ØªÙ‡ÛŒÙ‡ Ú©Ù†ÛŒØ¯.
-- Ú©Ø¯Ù‡Ø§ÛŒÛŒ Ø±Ø§ Ú©Ù‡ Ø§Ø³ØªÙØ§Ø¯Ù‡ Ù…ÛŒ Ú©Ù†ÛŒØ¯ØŒ Ø¯Ø±Ú© Ú©Ù†ÛŒØ¯.
-- Ø§Ø² Ø§Ø·Ù„Ø§Ø¹Ø§Øª ÙˆØ§Ù‚Ø¹ÛŒ Ø§Ø´Ø®Ø§Øµ Ø¨Ø±Ø§ÛŒ Ø¢Ø²Ù…Ø§ÛŒØ´ Ø§Ø³ØªÙØ§Ø¯Ù‡ Ù†Ú©Ù†ÛŒØ¯.
-- Ù¾Ø±ÙˆÚ˜Ù‡ Ø¯ÛŒÚ¯Ø±Ø§Ù† Ø±Ø§ Ø¨Ù‡ Ù†Ø§Ù… Ø®ÙˆØ¯ ØªØ­ÙˆÛŒÙ„ Ù†Ø¯Ù‡ÛŒØ¯.
+- Analyze software requirements.
+- Improve existing academic projects.
+- Build functional desktop applications.
+- Implement persistent data storage.
+- Apply basic security principles.
+- Test and package software.
+- Prepare professional documentation.
 
-Ø§ÛŒÙ† Repository ØµØ±ÙØ§Ù‹ ÛŒÚ© Ù…Ø±Ø¬Ø¹ Ø¢Ù…ÙˆØ²Ø´ÛŒ Ø§Ø³Øª Ùˆ Ø´Ø§Ù…Ù„ Ù¾Ø±ÙˆÚ˜Ù‡ ØªÚ©Ù…ÛŒÙ„ Ø´Ø¯Ù‡ ÛŒØ§ ÙØ§ÛŒÙ„ Ù†ØµØ¨ Ø¢Ù…Ø§Ø¯Ù‡ Ù†ÛŒØ³Øª.
+## Academic Integrity
+
+Students must develop their own projects, understand their implementation and acknowledge original authors.
+
+This repository provides educational guidance only. It does not contain completed academic projects, private databases or ready-to-submit applications.
+
+## Author
+
+Masoud Azam
+
+Academic Software Engineering Guide

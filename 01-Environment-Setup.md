@@ -1,34 +1,34 @@
-﻿# Step 01 - Environment Setup
+﻿# Step 01 - Development Environment
 
-## Ù‡Ø¯Ù
+## Objective
 
-Ø¢Ù…Ø§Ø¯Ù‡ Ø³Ø§Ø²ÛŒ Ú©Ù…Ù¾ÛŒÙˆØªØ± Ø¨Ø±Ø§ÛŒ ØªÙˆØ³Ø¹Ù‡ Ù†Ø±Ù… Ø§ÙØ²Ø§Ø±.
+Prepare your Windows computer for software development.
 
-## Ø§Ø¨Ø²Ø§Ø±Ù‡Ø§ÛŒ Ù…ÙˆØ±Ø¯ Ù†ÛŒØ§Ø²
+## Required Tools
 
-| Ø§Ø¨Ø²Ø§Ø± | Ú©Ø§Ø±Ø¨Ø±Ø¯ |
+| Tool | Purpose |
 | --- | --- |
-| Visual Studio Community | ØªÙˆØ³Ø¹Ù‡ C# Ùˆ Windows Forms |
-| .NET 10 SDK | Ø³Ø§Ø®Øª Ùˆ Ø§Ø¬Ø±Ø§ÛŒ Ø¨Ø±Ù†Ø§Ù…Ù‡ |
-| Visual Studio Code | ÙˆÛŒØ±Ø§ÛŒØ´ HTML, CSS Ùˆ JavaScript |
-| Git | Ù…Ø¯ÛŒØ±ÛŒØª Ù†Ø³Ø®Ù‡ Ù‡Ø§ÛŒ Ù¾Ø±ÙˆÚ˜Ù‡ |
-| WebView2 Runtime | Ù†Ù…Ø§ÛŒØ´ Ø±Ø§Ø¨Ø· ÙˆØ¨ Ø¯Ø± Ø¨Ø±Ù†Ø§Ù…Ù‡ Ø¯Ø³Ú©ØªØ§Ù¾ |
-| Inno Setup | Ø³Ø§Ø®Øª ÙØ§ÛŒÙ„ Ù†ØµØ¨ |
+| Visual Studio Community | C# and Windows Forms development |
+| .NET 10 SDK | Application development and compilation |
+| Visual Studio Code | Frontend development |
+| Git | Version control |
+| WebView2 Runtime | Desktop web interface |
+| Inno Setup | Windows installer creation |
 
-## Ù…Ù†Ø§Ø¨Ø¹ Ø±Ø³Ù…ÛŒ
+## Official Downloads
 
-- https://visualstudio.microsoft.com/
-- https://dotnet.microsoft.com/download
-- https://code.visualstudio.com/
-- https://git-scm.com/
-- https://developer.microsoft.com/microsoft-edge/webview2/
-- https://jrsoftware.org/isinfo.php
+- [Visual Studio](https://visualstudio.microsoft.com/)
+- [.NET SDK](https://dotnet.microsoft.com/download)
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Git](https://git-scm.com/)
+- [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/)
+- [Inno Setup](https://jrsoftware.org/isinfo.php)
 
-Ù‡Ù†Ú¯Ø§Ù… Ù†ØµØ¨ Visual Studio Ú¯Ø²ÛŒÙ†Ù‡ .NET Desktop Development Ø±Ø§ Ø§Ù†ØªØ®Ø§Ø¨ Ú©Ù†ÛŒØ¯.
+Select the .NET Desktop Development workload when installing Visual Studio.
 
-## Ø¨Ø±Ø±Ø³ÛŒ Ø§Ø¨Ø²Ø§Ø±Ù‡Ø§
+## Verify Installation
 
-Ø¯Ø± CMD ÛŒØ§ PowerShell Ø§Ø¬Ø±Ø§ Ú©Ù†ÛŒØ¯:
+Open CMD or PowerShell:
 
 ```powershell
 dotnet --version
@@ -36,21 +36,19 @@ dotnet --list-sdks
 git --version
 ```
 
-## ØªÙ…Ø±ÛŒÙ† Ø¹Ù…Ù„ÛŒ
-
-ÛŒÚ© Ù¾ÙˆØ´Ù‡ Ù…Ø³ØªÙ‚Ù„ Ø¨Ø±Ø§ÛŒ Ù¾Ø±ÙˆÚ˜Ù‡ Ø®ÙˆØ¯ Ø§ÛŒØ¬Ø§Ø¯ Ú©Ù†ÛŒØ¯.
+## Create a Workspace
 
 ```powershell
 mkdir C:\MyAcademicProject
 cd C:\MyAcademicProject
 ```
 
-Ù†Ø§Ù… Ù¾ÙˆØ´Ù‡ Ø±Ø§ Ù…Ø·Ø§Ø¨Ù‚ Ù¾Ø±ÙˆÚ˜Ù‡ Ø®ÙˆØ¯ ØªØºÛŒÛŒØ± Ø¯Ù‡ÛŒØ¯.
+Use a directory name appropriate for your project.
 
-## Ù…Ø¹ÛŒØ§Ø± Ù¾Ø°ÛŒØ±Ø´
+## Acceptance Checklist
 
-- [ ] Ø§Ø¨Ø²Ø§Ø±Ù‡Ø§ÛŒ Ù…ÙˆØ±Ø¯ Ù†ÛŒØ§Ø² Ù†ØµØ¨ Ø´Ø¯Ù‡ Ø§Ù†Ø¯.
-- [ ] Ø¯Ø³ØªÙˆØ±Ø§Øª Ø¨Ø±Ø±Ø³ÛŒ Ø¨Ø¯ÙˆÙ† Ø®Ø·Ø§ Ø§Ø¬Ø±Ø§ Ù…ÛŒ Ø´ÙˆÙ†Ø¯.
-- [ ] Ù¾ÙˆØ´Ù‡ Ù…Ø³ØªÙ‚Ù„ Ù¾Ø±ÙˆÚ˜Ù‡ Ø§ÛŒØ¬Ø§Ø¯ Ø´Ø¯Ù‡ Ø§Ø³Øª.
+- [ ] Development tools are installed.
+- [ ] Verification commands work.
+- [ ] A dedicated workspace exists.
 
-[Ù…Ø±Ø­Ù„Ù‡ Ø¨Ø¹Ø¯ÛŒ](02-Project-Development.md)
+[Next Step](02-Project-Development.md)
