@@ -49,3 +49,16 @@ This repository provides educational guidance only. It does not contain complete
 Masoud Azam
 
 Academic Software Engineering Guide
+
+## Project-Specific Guides
+
+After completing the five common learning steps, choose your assigned project.
+
+| Project | Development Guide |
+| --- | --- |
+| Student Evaluation System | [Open Student Evaluation Guide](06-Student-Evaluation-Guide.md) |
+| Qalam Billing System | [Open Qalam Billing Guide](07-Qalam-Billing-Guide.md) |
+
+Both guides provide independent development roadmaps, suggested requirements, database planning, implementation steps and acceptance tests.
+
+Students must develop their own applications.
